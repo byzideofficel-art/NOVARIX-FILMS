@@ -1,0 +1,150 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body.admin-body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.admin-header {
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #292929;
+}
+
+.admin-header a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.admin-header span,
+.admin-card h1 span {
+  color: #ed101b;
+}
+
+.admin-container {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+}
+
+.admin-card {
+  width: 100%;
+  max-width: 430px;
+  background: #121212;
+  border: 1px solid #333;
+  border-top: 4px solid #ed101b;
+  padding: 35px;
+  box-shadow: 0 15px 50px #000;
+}
+
+.admin-logo {
+  width: 65px;
+  height: 65px;
+  background: #ed101b;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.eyebrow {
+  color: #ed101b;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.admin-card h1 {
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.subtitle {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.admin-card label {
+  display: block;
+  margin: 17px 0 8px;
+  font-size: 12px;
+}
+
+.admin-card input {
+  width: 100%;
+  padding: 14px;
+  background: #080808;
+  color: white;
+  border: 1px solid #383838;
+  outline: none;
+}
+
+.admin-card input:focus {
+  border-color: #ed101b;
+}
+
+.admin-card button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 22px;
+  background: #ed101b;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.admin-card button:hover {
+  background: #bd0b14;
+}
+
+#loginMessage,
+#dashboardMessage {
+  color: #ff6565;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.dashboard-menu {
+  margin-top: 25px;
+}
+
+.dashboard-menu div {
+  background: #1b1b1b;
+  padding: 15px;
+  margin-bottom: 9px;
+  border-left: 3px solid #ed101b;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  font-size: 11px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media(max-width:480px) {
+  .admin-card {
+    padding: 25px;
+  }
+
+  .admin-card h1 {
+    font-size: 29px;
+  }
+}
