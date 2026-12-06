@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Login | NOVARIX FILMS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+
+<header class="admin-header">
+  <a href="index.html">NOVARIX <span>FILMS</span></a>
+  <a href="index.html">Back to Website</a>
+</header>
+
+<main class="admin-container">
+
+  <section class="admin-card" id="loginCard">
+    <div class="admin-logo">NF</div>
+    <p class="eyebrow">RESTRICTED ACCESS</p>
+    <h1>ADMIN <span>LOGIN</span></h1>
+    <p class="subtitle">Sign in to your control panel</p>
+
+    <form id="loginForm">
+      <label>Email Address</label>
+      <input id="email" type="email"
+        placeholder="Admin email" required>
+
+      <label>Password</label>
+      <input id="password" type="password"
+        placeholder="Admin password" required>
+
+      <button type="submit" id="loginButton">
+        SIGN IN
+      </button>
+    </form>
+
+    <p id="loginMessage" role="status"></p>
+  </section>
+
+  <section class="admin-card" id="dashboardCard" hidden>
+    <div class="admin-logo">NF</div>
+    <p class="eyebrow">CONTROL ROOM</p>
+    <h1>ADMIN <span>DASHBOARD</span></h1>
+
+    <p class="subtitle">Welcome to NOVARIX FILMS</p>
+
+    <p id="adminEmail"></p>
+
+    <div class="dashboard-menu">
+      <div>🎬 Movie Management</div>
+      <div>📤 Video Upload</div>
+      <div>🖼️ Poster Management</div>
+      <div>⚙️ Website Settings</div>
+    </div>
+
+    <button id="logoutButton" type="button">
+      LOG OUT
+    </button>
+    <p id="dashboardMessage"></p>
+  </section>
+
+</main>
+
+<footer>© 2026 NOVARIX FILMS</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="admin.js"></script>
+
+</body>
+  </html>
+  
